@@ -1,12 +1,106 @@
-# React + Vite
+# Employee Management System (EMS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web-based **Employee Management System** built with **React.js and Vite**. The application provides separate dashboards for administrators and employees, making it easy to manage employee-related information and tasks.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* 🔐 Employee and Admin Login
+* 👨‍💼 Employee Dashboard
+* 👑 Admin Dashboard
+* 📊 Dashboard-based employee management
+* 💾 Local storage-based login persistence
+* 📱 Responsive user interface
+* ⚡ Fast development with Vite
+* 🎨 Modern UI using Tailwind CSS
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Frontend:** React.js
+* **Build Tool:** Vite
+* **Styling:** Tailwind CSS
+* **Language:** JavaScript
+* **State Management:** React Hooks & Context API
+* **Authentication:** Local Storage
+* **Package Manager:** npm
+
+## 📂 Project Structure
+
+```text
+EMS/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Auth/
+│   │   │   └── Login.jsx
+│   │   └── Dashboard/
+│   │       ├── AdminDashboard.jsx
+│   │       └── EmployeeDashboard.jsx
+│   ├── context/
+│   │   └── AuthProvider.jsx
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+├── vite.config.js
+├── tailwind.config.js
+└── index.html
+```
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/SudhaVerma25/Employee-Management-System.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd Employee-Management-System
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+The application will be available at:
+
+```text
+http://localhost:5173
+```
+
+## 🔑 Demo Login
+
+### Admin
+
+```text
+Email: admin@me.com
+Password: 123
+```
+
+### Employee
+
+Employee credentials depend on the employee data configured in the application.
+
+## 📸 Application
+
+The application includes:
+
+* Login page
+* Admin dashboard
+* Employee dashboard
+* Employee management interface
+
+## 🎯 Project Purpose
+
+The main purpose of this project is to demonstrate a role-based employee management interface using React.js. It focuses on component-based development, state management, conditional rendering, authentication flow, and responsive UI design.
+
+⭐ If you find this project useful, consider giving it a star!
